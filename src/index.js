@@ -13,4 +13,3 @@ if(document.getElementById('settings-content')) {
 if(document.getElementById('widget-content')) {
   ReactDOM.render(<WidgetApp sockjs={window.sockjs}/>, document.getElementById('widget-content'));
 }
-Actions.registerSockJs();
