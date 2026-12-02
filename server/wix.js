@@ -16,7 +16,6 @@ function parseSiteId(req, res, next) {
   if(!req.query['instance'] && process.env.NODE_ENV === 'production') {
     return next();
   }
-  console.log(process.env.WIX_SECRET);
   if(!process.env.WIX_SECRET) {
     console.error("missing WIX_SECRET");
     return res.send("missing WIX_SECRET");
